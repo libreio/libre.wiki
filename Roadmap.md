@@ -2,9 +2,11 @@
 
 This release is expected on the 17th of Feb and must provide a skeleton of the app, hosted on Heroku. Deployment and CI pipeline should be configured. PDD should be automated. EST (estimates) should be automated.
 
+[Released already](https://github.com/teamed/nerodesk/releases/tag/0.1)
+
 ## 0.2
 
-This release is expected on the 24th of Feb and must include:
+This release is expected on the 27th of Feb and must include:
 
  * user can login/logout using Facebook OAuth (or our own login mechanism)
  * user can upload a file
@@ -13,7 +15,7 @@ This release is expected on the 24th of Feb and must include:
 
 ## 0.3
 
-Expected on the 10th of March:
+Expected on the 17th of March:
 
  * user can browse his files
  * user can share a file with other users
@@ -21,10 +23,10 @@ Expected on the 10th of March:
 
 ## 0.4
 
-Expected on the 24th of March:
+Expected on the 30th of March:
 
  * we prevent users to store more than 2Gb for a free account
 
 ## 1.0
 
-Expected on the 7th of April and is a fully market ready version of the product.
+Expected on the 14th of April and is a fully market ready version of the product.
