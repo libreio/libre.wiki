@@ -12,9 +12,11 @@ This release is expected on the 27th of Feb and must include:
 
 This release should mostly define the architect of the system and prepare us for the next release. Besides that, we should finish the creation of Takes Framework skeleton, which will help us to create UI in the next release.
 
+Released on [17th of March](https://github.com/teamed/nerodesk/releases/tag/0.2).
+
 ## 0.3
 
-Expected on the 17th of March:
+Expected on the 24th of March:
 
  * user can login/logout using Facebook OAuth (or our own login mechanism)
  * user can upload a file
