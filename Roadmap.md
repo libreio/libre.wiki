@@ -24,13 +24,13 @@ Expected on the 24th of March:
  * user can delete a file
  * user can browse his files
  * user can share a file with other users
- * user can fund his account via PayPal
 
 ## 0.4
 
 Expected on the 30th of March:
 
  * we prevent users to store more than 2Gb for a free account
+ * user can fund his account via PayPal
 
 ## 1.0
 
