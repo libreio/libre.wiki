@@ -16,7 +16,7 @@ Released on [17th of March](https://github.com/teamed/nerodesk/releases/tag/0.2)
 
 ## 0.3
 
-Expected on the 24th of March:
+Expected on the 26th of March:
 
  * user can login/logout using Facebook OAuth (or our own login mechanism)
  * user can upload a file
@@ -27,7 +27,7 @@ Expected on the 24th of March:
 
 ## 0.4
 
-Expected on the 30th of March:
+Expected on the 31th of March:
 
  * we prevent users to store more than 2Gb for a free account
  * user can fund his account via PayPal
