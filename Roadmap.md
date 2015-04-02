@@ -2,7 +2,7 @@
 
 This release is expected on the 17th of Feb and must provide a skeleton of the app, hosted on Heroku. Deployment and CI pipeline should be configured. PDD should be automated. EST (estimates) should be automated.
 
-[Released already](https://github.com/teamed/nerodesk/releases/tag/0.1)
+Released on [16th of February](https://github.com/teamed/nerodesk/releases/tag/0.1)
 
 ## 0.2
 
@@ -22,13 +22,16 @@ Expected on the 26th of March:
  * user can upload a file
  * user can download a file
  * user can delete a file
- * user can browse his files
+ * user can browse their files
  * user can share a file with other users
+
+Released on [26th of March](https://github.com/teamed/nerodesk/releases/tag/0.3).
 
 ## 0.4
 
 Expected on the 31th of March:
 
+ * user can delete their account
  * we prevent users to store more than 2Gb for a free account
  * user can fund his account via PayPal
 
