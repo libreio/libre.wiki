@@ -33,7 +33,7 @@ Expected on the 31th of March:
 
  * user can delete their account
  * we prevent users to store more than 2Gb for a free account
- * user can fund his account via PayPal
+ * user can fund their account via PayPal
 
 ## 1.0
 
