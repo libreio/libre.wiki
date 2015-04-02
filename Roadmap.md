@@ -29,7 +29,7 @@ Released on [26th of March](https://github.com/teamed/nerodesk/releases/tag/0.3)
 
 ## 0.4
 
-Expected on the 31th of March:
+Expected on the 31st of March:
 
  * user can delete their account
  * we prevent users to store more than 2Gb for a free account
