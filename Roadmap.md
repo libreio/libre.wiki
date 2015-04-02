@@ -2,7 +2,7 @@
 
 This release is expected on the 17th of Feb and must provide a skeleton of the app, hosted on Heroku. Deployment and CI pipeline should be configured. PDD should be automated. EST (estimates) should be automated.
 
-Released on [16th of February](https://github.com/teamed/nerodesk/releases/tag/0.1)
+Released on [16th of February](https://github.com/teamed/nerodesk/releases/tag/0.1).
 
 ## 0.2
 
