@@ -29,11 +29,14 @@ Released on [26th of March](https://github.com/teamed/nerodesk/releases/tag/0.3)
 
 ## 0.4
 
-Expected on the 31st of March:
+Expected on the 8th of April:
 
  * user can delete their account
  * we prevent users to store more than 2Gb for a free account
- * user can fund their account via PayPal
+
+## 0.5
+
+ * user can fund their account via PayPal (depends on PayPal merchant account availability)
 
 ## 1.0
 
